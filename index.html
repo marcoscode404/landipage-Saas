@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayBook - Gestão Inteligente para sua Quadra Esportiva</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide-react@latest/dist/lucide-react.js"></script>
+    <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(120deg, #0f172a 0%, #1e293b 100%);
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .feature-card {
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-900">
+                <span class="text-indigo-600">Play</span>Book
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#funcionalidades" class="text-slate-600 hover:text-indigo-600">Funcionalidades</a>
+                <a href="#planos" class="text-slate-600 hover:text-indigo-600">Planos</a>
+                <a href="#faq" class="text-slate-600 hover:text-indigo-600">Dúvidas</a>
+            </nav>
+            <a href="#planos" class="cta-button hidden md:inline-block bg-indigo-600 text-white font-semibold px-5 py-2 rounded-lg hover:bg-indigo-700">
+                Começar Grátis
+            </a>
+            <button class="md:hidden text-slate-800">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
+                    Diga adeus ao papel e ao WhatsApp.
+                    <br>
+                    <span class="text-indigo-600">Sua quadra na era digital.</span>
+                </h1>
+                <p class="max-w-3xl mx-auto text-lg md:text-xl text-slate-600 mb-10">
+                    A plataforma completa para agendamentos, vendas, planos mensais e controle financeiro. Feita sob medida para o cenário brasileiro.
+                </p>
+                <div class="flex justify-center items-center gap-4">
+                    <a href="#planos" class="cta-button bg-indigo-600 text-white font-bold px-8 py-4 rounded-lg hover:bg-indigo-700 text-lg">
+                        Começar a usar (é grátis!)
+                    </a>
+                    <a href="#funcionalidades" class="cta-button bg-white text-indigo-600 font-bold px-8 py-4 rounded-lg hover:bg-slate-100 border border-slate-300 text-lg">
+                        Ver funcionalidades
+                    </a>
+                </div>
+                <div class="mt-16">
+                    <img src="https://placehold.co/1200x600/E0E7FF/4F46E5?text=Dashboard+PlayBook" alt="Dashboard do sistema PlayBook em um notebook" class="mx-auto rounded-xl shadow-2xl w-full max-w-5xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="funcionalidades" class="py-20 md:py-28 bg-slate-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Tudo que você precisa, em um só lugar</h2>
+                    <p class="text-lg text-slate-600 mt-4 max-w-2xl mx-auto">Organize sua operação, economize tempo e aumente seu faturamento com nossas ferramentas.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-lg w-12 h-12 flex items-center justify-center mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-days"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Agenda Inteligente</h3>
+                        <p class="text-slate-600">Visualize e gerencie todas as reservas em uma tela simples e intuitiva. Chega de conflitos de horários.</p>
+                    </div>
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-lg w-12 h-12 flex items-center justify-center mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Cardápio Digital e Vendas</h3>
+                        <p class="text-slate-600">Controle as vendas do bar, adicione o consumo direto na conta do cliente e gerencie seu estoque de forma fácil.</p>
+                    </div>
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                         <div class="bg-indigo-100 text-indigo-600 rounded-lg w-12 h-12 flex items-center justify-center mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Notificações Automáticas</h3>
+                        <p class="text-slate-600">Envie confirmações e lembretes de agendamento por WhatsApp ou e-mail. Reduza faltas e melhore a comunicação.</p>
+                    </div>
+                    <!-- Feature Card 4 -->
+                    <div class="feature-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                         <div class="bg-indigo-100 text-indigo-600 rounded-lg w-12 h-12 flex items-center justify-center mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bar-chart-3"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Dashboard Financeiro</h3>
+                        <p class="text-slate-600">Tenha uma visão clara do seu faturamento, despesas e lucro. Relatórios simples para tomar decisões inteligentes.</p>
+                    </div>
+                    <!-- Feature Card 5 -->
+                    <div class="feature-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                         <div class="bg-indigo-100 text-indigo-600 rounded-lg w-12 h-12 flex items-center justify-center mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Página para Clientes</h3>
+                        <p class="text-slate-600">Ofereça uma página mobile para seus clientes verem os horários disponíveis e fazerem pré-reservas (opcional).</p>
+                    </div>
+                     <!-- Feature Card 6 -->
+                    <div class="feature-card bg-white p-8 rounded-xl shadow-lg border border-slate-200">
+                         <div class="bg-indigo-100 text-indigo-600 rounded-lg w-12 h-12 flex items-center justify-center mb-5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gem"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M12 22V9"/><path d="m3.29 9 8.71 13 8.71-13"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Planos e Pacotes</h3>
+                        <p class="text-slate-600">Crie e gerencie planos mensais para seus clientes fixos. Controle pagamentos e renovações automaticamente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="planos" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Planos simples e sem surpresas</h2>
+                    <p class="text-lg text-slate-600 mt-4 max-w-2xl mx-auto">Comece de graça e evolua conforme seu negócio cresce. Sem contrato de fidelidade.</p>
+                </div>
+                <div class="flex flex-col lg:flex-row justify-center items-center gap-8">
+                    <!-- Free Plan -->
+                    <div class="w-full max-w-md border-2 border-slate-200 rounded-xl p-8">
+                        <h3 class="text-2xl font-bold text-slate-900">Grátis</h3>
+                        <p class="text-slate-600 mt-2 mb-6">Para quem está começando a organizar a casa.</p>
+                        <p class="text-5xl font-extrabold text-slate-900 mb-6">R$0 <span class="text-xl font-medium text-slate-500">/mês</span></p>
+                        <ul class="space-y-4 text-slate-600 mb-8">
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-green-500 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Até 1 quadra</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-green-500 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Limite de 50 agendamentos/mês</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-green-500 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Agenda e Cardápio Digital</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-green-500 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Suporte via comunidade</li>
+                        </ul>
+                        <button class="cta-button w-full bg-slate-200 text-slate-800 font-bold py-3 rounded-lg hover:bg-slate-300">Começar Agora</button>
+                    </div>
+                    
+                    <!-- Pro Plan -->
+                    <div class="w-full max-w-md border-2 border-indigo-600 rounded-xl p-8 relative shadow-2xl">
+                        <div class="absolute top-0 -translate-y-1/2 bg-indigo-600 text-white px-4 py-1 rounded-full text-sm font-semibold">MAIS POPULAR</div>
+                        <h3 class="text-2xl font-bold text-indigo-600">PRO</h3>
+                        <p class="text-slate-600 mt-2 mb-6">Para negócios que querem crescer e profissionalizar.</p>
+                        <p class="text-5xl font-extrabold text-slate-900 mb-1">R$49 <span class="text-xl font-medium text-slate-500">a R$149/mês</span></p>
+                        <p class="text-sm text-slate-500 mb-6">Preço varia com o número de quadras.</p>
+                        <ul class="space-y-4 text-slate-600 mb-8">
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-indigo-600 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Tudo do plano Grátis, e mais:</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-indigo-600 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Quadras e agendamentos ilimitados</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-indigo-600 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Múltiplos usuários e permissões</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-indigo-600 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Relatórios financeiros completos</li>
+                             <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-indigo-600 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Pagamentos online (em breve)</li>
+                            <li class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2 text-indigo-600 mr-3"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>Suporte prioritário via WhatsApp</li>
+                        </ul>
+                        <button class="cta-button w-full bg-indigo-600 text-white font-bold py-3 rounded-lg hover:bg-indigo-700">Experimentar o PRO</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 md:py-28 bg-slate-100">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Dúvidas Frequentes</h2>
+                </div>
+                <div class="space-y-6">
+                    <details class="bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-semibold text-slate-800 cursor-pointer">
+                            Preciso instalar algum programa?
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
+                        </summary>
+                        <p class="text-slate-600 mt-4">
+                            Não! O PlayBook é 100% online. Você pode acessá-lo de qualquer dispositivo com internet, seja computador, tablet ou celular, sem precisar baixar ou instalar nada.
+                        </p>
+                    </details>
+                    <details class="bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-semibold text-slate-800 cursor-pointer">
+                            Meus dados e dos meus clientes estão seguros?
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
+                        </summary>
+                        <p class="text-slate-600 mt-4">
+                            Sim. A segurança é nossa prioridade máxima. Utilizamos criptografia de ponta e servidores seguros para garantir que todas as informações do seu negócio estejam sempre protegidas.
+                        </p>
+                    </details>
+                    <details class="bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-semibold text-slate-800 cursor-pointer">
+                            Existe algum contrato de fidelidade?
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
+                        </summary>
+                        <p class="text-slate-600 mt-4">
+                            Não há fidelidade. Você pode cancelar sua assinatura a qualquer momento, sem burocracia ou multas. Queremos que você fique conosco pela qualidade do serviço, não por obrigação contratual.
+                        </p>
+                    </details>
+                     <details class="bg-white p-6 rounded-lg shadow-sm group">
+                        <summary class="flex justify-between items-center font-semibold text-slate-800 cursor-pointer">
+                            Como funciona o suporte técnico?
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down transition-transform duration-300 group-open:rotate-180"><path d="m6 9 6 6 6-6"/></svg>
+                        </summary>
+                        <p class="text-slate-600 mt-4">
+                            Oferecemos suporte rápido e humanizado. Para clientes do plano PRO, o atendimento prioritário é feito via WhatsApp. Clientes do plano gratuito têm acesso à nossa base de conhecimento e suporte via comunidade.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="gradient-bg py-20 md:py-28">
+             <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white leading-tight mb-6">
+                    Pronto para modernizar a gestão da sua quadra?
+                </h2>
+                <p class="max-w-3xl mx-auto text-lg md:text-xl text-slate-300 mb-10">
+                    Crie sua conta gratuita e veja a diferença em menos de 7 dias. Simplifique sua rotina e foque no crescimento do seu negócio.
+                </p>
+                <a href="#planos" class="cta-button bg-white text-indigo-600 font-bold px-10 py-5 rounded-lg hover:bg-slate-100 text-xl shadow-lg">
+                    Quero Simplificar Minha Gestão
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2024 PlayBook. Todos os direitos reservados.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="hover:text-white">Termos de Uso</a>
+                <a href="#" class="hover:text-white">Política de Privacidade</a>
+                <a href="#" class="hover:text-white">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
